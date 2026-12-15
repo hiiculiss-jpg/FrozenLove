@@ -14,7 +14,7 @@
     cart: 'dp_cart',
     seeded: 'dp_seeded_v2'
   };
-  const WHATSAPP_NUMBER = '6281234567890'; // demo number — international format, no +
+  const WHATSAPP_NUMBER = '6281952011320'; // demo number — international format, no +
   const CURRENCY = 'Rp';
 
   // ---------- Seed data (with authentic local photography) ----------
